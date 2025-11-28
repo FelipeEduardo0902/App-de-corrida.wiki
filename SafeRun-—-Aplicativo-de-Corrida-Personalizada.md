@@ -1,4 +1,3 @@
-Welcome to the App-de-corrida wiki!
 <html>
 <body>
 <!--StartFragment--><h1 data-start="190" data-end="243">🏃‍♂️ SafeRun — Aplicativo de Corrida Personalizada</h1>
